@@ -1,4 +1,4 @@
-I'm Rosh Rehman, an Android developer based in Delhi. I build mobile apps that work well with screen readers, and I'm currently memorising the Quran.
+I'm Rosh Rehman, an Android developer based in Delhi. I build Android apps for everyone — blind, low vision and sighted users alike — and I'm currently memorising the Quran.
 
 My recent work is Noorul Quran, an Islamic app for reading, prayer and remembrance, and Quran reader for NVDA, which brings the Quran to blind computer users in Hindi, Urdu and English.
 
